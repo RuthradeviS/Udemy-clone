@@ -65,8 +65,7 @@ padding: 20px;
 right: 0;
 display: none;
 }
-.mylearning:hover.mylearning__popup
-{ 
+.mylearning:hover.mylearning__popup{
     display: block;
 }
 
